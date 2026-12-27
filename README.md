@@ -1,13 +1,21 @@
 # Hi, I'm Avanish Rawat
 
-ML/AI Engineer | NJIT Data Science '27 — building end-to-end AI systems spanning RAG pipelines,
-computer vision, multimodal analytics, and deep learning.
+Data Science BS + MS in AI student at NJIT, building AI systems spanning agent memory, RAG, computer vision, and multimodal analytics.
 
-📍 Jersey City, NJ · B.S. Data Science, NJIT (2027) · Seeking ML/AI internships
+📍 Jersey City, NJ · B.S. Data Science (2027) · M.S. Artificial Intelligence (2028) · Seeking Summer 2027 ML/AI and data science internships
 
 ---
 
 ## Projects
+
+### 🕒 Time-Aware Event Memory for Conversational Agents
+Capstone project; I led a team of four. A memory layer that tracks when events happened and whether they were planned, completed, or cancelled. On the LoCoMo benchmark, correct dates rose from 19% to 62% over a flat TF-IDF baseline. Single-hop F1 fell by about 5 points, and overall F1 was about even.
+
+`Python` `Qwen2.5` `Ollama` `sentence-transformers` `scikit-learn`
+
+🔗 [github.com/AvanishRawat/temporal-graph-memory-agent](https://github.com/AvanishRawat/temporal-graph-memory-agent)
+
+---
 
 ### 🧠 Graph RAG AI Tutor
 Knowledge graph + RAG system that ingests course websites, PDFs, and YouTube transcripts,
@@ -30,15 +38,19 @@ generate timestamped HTML game reports.
 🔗 [github.com/AvanishRawat/basketball-game-analytics](https://github.com/AvanishRawat/basketball-game-analytics)
 
 ---
+
 ### ⚽ Football Player Tracking
 YOLOv11n + DeepSORT pipeline that detects and persistently tracks players
 and the ball across 1,074 frames of football match video, maintaining
 consistent IDs through occlusions using Kalman filter motion prediction
 and ReID appearance embeddings.
+
 `Python` `YOLOv11` `DeepSORT` `OpenCV` `PyTorch`
+
 🔗 [github.com/AvanishRawat/football-player-tracking](https://github.com/AvanishRawat/football-player-tracking)
 
 ---
+
 ### 🐱🐶 CNN Image Classifier with Interpretability
 PyTorch CNN trained on 4,000 images with Grad-CAM and Occlusion Sensitivity
 interpretability, FGSM adversarial robustness testing, and Qdrant vector similarity search.
@@ -47,19 +59,17 @@ interpretability, FGSM adversarial robustness testing, and Qdrant vector similar
 
 🔗 [github.com/AvanishRawat/cats-vs-dogs-cnn](https://github.com/AvanishRawat/cats-vs-dogs-cnn)
 
-
 ---
 
 ### 📉 Customer Churn Prediction
-End-to-end ML pipeline on the Telco Churn dataset — EDA, preprocessing,
-logistic regression and random forest baselines with threshold tuning.
+Predicts which telecom customers will leave, using 7,043 customer records. Logistic regression matched a random forest (0.84 ROC-AUC each), and lowering the decision threshold to 0.3 caught 85% of churners at 48% precision.
 
 `Python` `scikit-learn` `pandas` `Jupyter`
 
 🔗 [github.com/AvanishRawat/ml-churn-prediction](https://github.com/AvanishRawat/ml-churn-prediction)
 
-
 ---
+
 ## Tech Stack
 
 **ML/AI** · PyTorch · YOLOv8 · Whisper · Captum · HuggingFace Transformers · Ollama · scikit-learn
